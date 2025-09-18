@@ -1,0 +1,201 @@
+<!-- 🔹 3. Navigasyon Menüsü (Üst Menü)
+
+HTML: <ul><li> ile 4–5 tane link koy.
+
+CSS: Listeyi yatay sırala (display: inline-block veya flex), arka plan rengi ve hover efekti ver.
+👉 Amaç: Menü yapısını kavramak. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        @media (max-width: 600px) {
+
+            /*Küçük ekranlara da uyum sağlayabilmesi için*/
+            ul li {
+                display: block;
+                width: 100%;
+                margin: 0;
+            }
+        }
+
+        ul {
+            list-style-type: none;
+            background-color: rgb(121, 125, 123);
+            width: 100%;
+            padding: 0;
+        }
+
+        ul li {
+            display: inline-block;
+            width: 150px;
+            padding: 15px;
+            margin-right: 15px;
+        }
+
+        ul li:hover {
+            background-color: red;
+            transition: 0.3s;
+        }
+
+        div ul li a {
+            text-decoration: none;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: bold;
+        }
+
+        ul li a:hover {
+            color: aliceblue;
+            transition: 0.2s;
+        }
+
+        i {
+            padding-right: 10px;
+        }
+
+        #burgers {
+            position: absolute;
+            z-index: 1;
+            display: none;
+            margin-top: 15px;
+            margin-left: -15px;
+            width: 180px;
+        }
+
+        #pizzas {
+            position: absolute;
+            z-index: 1;
+            display: none;
+            margin-top: 15px;
+            margin-left: -15px;
+            width: 180px;
+        }
+
+        #drinks {
+            position: absolute;
+            z-index: 1;
+            display: none;
+            margin-top: 15px;
+            margin-left: -15px;
+            width: 180px;
+        }
+
+        #ice-creams {
+            position: absolute;
+            z-index: 1;
+            display: none;
+            margin-top: 15px;
+            margin-left: -15px;
+            width: 180px;
+        }
+
+        .burger:hover #burgers {
+            display: block;
+        }
+
+        .pizza:hover #pizzas {
+            display: block;
+        }
+
+        .drink:hover #drinks {
+            display: block;
+        }
+
+        .ice-cream:hover #ice-creams {
+            display: block;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <div class="restaurant_menu">
+        <ul>
+            <li class="burger">
+                <a href="https://www.burgerking.com.tr/" target="_blank"><i class="fa-solid fa-burger"></i>Burger's</a>
+
+                <div id="burgers">
+                    <ul>
+                        <li><a href="https://www.burgerking.com.tr/kampanyalar/buyuk-ekonomikings-menuler"
+                                target="_blank">Tavuk + Tavuk</a></li>
+                        <li><a href="https://www.burgerking.com.tr/kampanyalar/iki-buyuk-lezzet-bulustu"
+                                target="_blank">Tavuk + Kofte</a></li>
+                        <li><a href="https://www.burgerking.com.tr/kampanyalar/garanti-bbva-mobil-den-whopper-menu"
+                                target="_blank">Kofte + Kofte</a></li>
+                    </ul>
+                </div>
+
+            </li>
+
+            <li class="pizza">
+                <a href="https://www.dominos.com.tr/" target="_blank"><i
+                        class="fa-solid fa-pizza-slice"></i>Pizza's</i></a>
+
+                <div id="pizzas">
+                    <ul>
+                        <li><a href="https://www.dominos.com.tr/bol-malzemos/_BMPIZ/urun?itemListName=Senin%20Icin%20Sectiklerimiz&isFilterApplied=false&isSearchApplied=true"
+                                target="_blank">Special</a></li>
+                        <li><a href="https://www.dominos.com.tr/karisik/_KARISIK/urun?itemListName=Pizzalar"
+                                target="_blank">Mix</a></li>
+                        <li><a href="https://www.dominos.com.tr/margarita/PIZZA/urun?itemListName=Pizzalar"
+                                target="_blank">Margarita</a></li>
+                        <li><a href="https://www.dominos.com.tr/arama?searchText=akdeniz" target="_blank">Akdeniz</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </li>
+
+            <li class="drink">
+                <a href="https://icecekdukkani.com/?srsltid=AfmBOor3kPTOdNUV_ojWP7IZboT654YCIm_s1Zq88EulJBfKghJInBV9"
+                    target="_blank"><i class="fa-solid fa-wine-glass"></i>Drink's</i></a>
+
+                <div id="drinks">
+                    <ul>
+                        <li><a href="https://icecekdukkani.com/urun-kategori/kahve-grubu/" target="_blank">Coffee</a>
+                        </li>
+                        <li><a href="https://icecekdukkani.com/urun-kategori/cay-grubu/" target="_blank">Tea</a></li>
+                        <li><a href="https://icecekdukkani.com/urun-kategori/aromali-icecekler/"
+                                target="_blank">Flavored drinks</a></li>
+                        <li><a href="https://icecekdukkani.com/urun-kategori/slush-buzlas-urunleri/" target="_blank">Ice
+                                Slush</a></li>
+
+                    </ul>
+                </div>
+
+            </li>
+
+            <li class="ice-cream">
+                <a href="https://www.algida.com.tr/urunler.html" target="_blank"><i
+                        class="fa-solid fa-ice-cream"></i>Ice Cream's</i></a>
+
+                <div id="ice-creams">
+                    <ul>
+                        <li><a href="https://www.algida.com.tr/search.html?query=vanilya" target="_blank">Vanilia</a>
+                        </li>
+                        <li><a href="https://www.algida.com.tr/search.html?query=kakao" target="_blank">Cocoa</a></li>
+                        <li><a href="https://www.algida.com.tr/search.html?query=limon" target="_blank">Lemon</a></li>
+                        <li><a href="https://www.algida.com.tr/search.html?query=vişne" target="_blank">Cherry</a></li>
+                        <li><a href="https://www.algida.com.tr/search.html?query=%C3%A7ilek"
+                                target="_blank">Stravberry</a></li>
+                        <li><a href="https://www.algida.com.tr/search.html?query=muz" target="_blank">Banana</a></li>
+                        <li><a href="https://www.algida.com.tr/search.html?query=portakal" target="_blank">Orange</a>
+                        </li>
+                        <li><a href="https://www.algida.com.tr/search.html?query=karamel" target="_blank">Caramel</a>
+                        </li>
+                        <li><a href="https://www.algida.com.tr/search.html?query=ahududu" target="_blank">Raspberry</a>
+                        </li>
+                    </ul>
+                </div>
+            </li>
+
+        </ul>
+    </div>
+</body>
+
+</html>
